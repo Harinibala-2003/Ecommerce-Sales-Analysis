@@ -1,0 +1,201 @@
+product_id,product_name,category,price
+PROD001,Children's Book X,Books,16389.7
+PROD002,Fiction Book Plus,Books,8069.29
+PROD003,Laptop Plus,Electronics,13038.22
+PROD004,Cookbook Pro,Books,37934.16
+PROD005,Mixer Pro,Home & Kitchen,64816.06
+PROD006,Dress Plus,Fashion,6159.31
+PROD007,Mixer Pro,Home & Kitchen,61259.73
+PROD008,Laptop X,Electronics,28267.97
+PROD009,Biography Pro,Books,25000.25
+PROD010,Career Guide Classic,Books,14112.82
+PROD011,Sneakers Classic,Fashion,29100.99
+PROD012,T-Shirt X,Fashion,40322.26
+PROD013,Sneakers Lite,Fashion,26896.51
+PROD014,Sunscreen Pro,Beauty,5883.44
+PROD015,Career Guide Lite,Books,13124.07
+PROD016,Moisturizer X,Beauty,51705.83
+PROD017,Cookbook Lite,Books,35484.3
+PROD018,Cookbook X,Books,32754.59
+PROD019,Cookbook Plus,Books,1887.91
+PROD020,Moisturizer Pro,Beauty,58245.45
+PROD021,Mixer Lite,Home & Kitchen,34506.74
+PROD022,Moisturizer Plus,Beauty,6687.81
+PROD023,Sneakers X,Fashion,53095.09
+PROD024,Laptop X,Electronics,55053.38
+PROD025,Cookbook Plus,Books,11610.48
+PROD026,Shampoo Classic,Beauty,59425.82
+PROD027,Headphones X,Electronics,36721.26
+PROD028,Moisturizer Lite,Beauty,35329.22
+PROD029,Dress Pro,Fashion,6047.77
+PROD030,Jacket Plus,Fashion,1490.35
+PROD031,Fiction Book Classic,Books,59679.59
+PROD032,Jeans Classic,Fashion,46657.28
+PROD033,Mixer Pro,Home & Kitchen,9770.89
+PROD034,T-Shirt X,Fashion,55971.24
+PROD035,Headphones Lite,Electronics,38173.47
+PROD036,Bedsheet Classic,Home & Kitchen,9041.2
+PROD037,Dress Lite,Fashion,42266.53
+PROD038,Jacket X,Fashion,51196.86
+PROD039,Jacket Plus,Fashion,24718.67
+PROD040,Cookware Set Plus,Home & Kitchen,47427.97
+PROD041,Sunscreen X,Beauty,2297.43
+PROD042,Shampoo X,Beauty,14513.23
+PROD043,Face Wash Lite,Beauty,9312.83
+PROD044,Laptop Classic,Electronics,63858.18
+PROD045,T-Shirt Classic,Fashion,29141.07
+PROD046,Cookware Set Plus,Home & Kitchen,45117.5
+PROD047,Bedsheet Pro,Home & Kitchen,46882.52
+PROD048,Smartwatch Lite,Electronics,47671.21
+PROD049,Dress Lite,Fashion,57338.62
+PROD050,Air Fryer Lite,Home & Kitchen,6771.67
+PROD051,Children's Book Plus,Books,10739.3
+PROD052,Smartphone Classic,Electronics,1500.07
+PROD053,Mixer Pro,Home & Kitchen,22348.51
+PROD054,Career Guide Pro,Books,35648.14
+PROD055,Headphones X,Electronics,64045.88
+PROD056,Fiction Book Lite,Books,61270.2
+PROD057,Jacket Lite,Fashion,10379.48
+PROD058,Headphones Plus,Electronics,63340.99
+PROD059,Children's Book X,Books,17388.42
+PROD060,Bedsheet Plus,Home & Kitchen,6414.45
+PROD061,Children's Book X,Books,54622.41
+PROD062,T-Shirt Classic,Fashion,446.25
+PROD063,Headphones X,Electronics,31324.76
+PROD064,Smartphone Plus,Electronics,11269.1
+PROD065,Mixer Lite,Home & Kitchen,54876.08
+PROD066,Vacuum Cleaner Lite,Home & Kitchen,31892.96
+PROD067,Mixer X,Home & Kitchen,25311.14
+PROD068,Vacuum Cleaner Classic,Home & Kitchen,12289.76
+PROD069,Headphones Lite,Electronics,30335.22
+PROD070,Sneakers X,Fashion,4193.29
+PROD071,Smartphone Classic,Electronics,52569.88
+PROD072,Children's Book Plus,Books,36072.96
+PROD073,Children's Book Lite,Books,62772.64
+PROD074,Children's Book Plus,Books,31061.27
+PROD075,Smartwatch Pro,Electronics,32735.68
+PROD076,Perfume X,Beauty,9753.76
+PROD077,Career Guide Plus,Books,63196.26
+PROD078,Jeans Pro,Fashion,27634.12
+PROD079,Career Guide Plus,Books,54250.04
+PROD080,Bedsheet Pro,Home & Kitchen,5838.47
+PROD081,Sunscreen X,Beauty,21332.34
+PROD082,Air Fryer Lite,Home & Kitchen,59632.01
+PROD083,Tablet X,Electronics,34061.54
+PROD084,Fiction Book Lite,Books,9895.97
+PROD085,Perfume X,Beauty,49342.61
+PROD086,Smartphone X,Electronics,50714.28
+PROD087,Air Fryer Classic,Home & Kitchen,57087.38
+PROD088,Vacuum Cleaner Lite,Home & Kitchen,37266.68
+PROD089,Fiction Book Plus,Books,18046.11
+PROD090,Jacket X,Fashion,44316.35
+PROD091,Fiction Book Lite,Books,57844.3
+PROD092,Cookware Set Pro,Home & Kitchen,48524.33
+PROD093,Bedsheet Pro,Home & Kitchen,22093.06
+PROD094,Bedsheet Classic,Home & Kitchen,54816.3
+PROD095,Laptop Plus,Electronics,19670.43
+PROD096,Cookbook Classic,Books,47425.93
+PROD097,Face Wash Plus,Beauty,28822.68
+PROD098,Biography X,Books,56393.71
+PROD099,Tablet Plus,Electronics,4451.05
+PROD100,Sunscreen Plus,Beauty,50777.25
+PROD101,Perfume Pro,Beauty,11457.35
+PROD102,T-Shirt Plus,Fashion,2342.04
+PROD103,Headphones Plus,Electronics,17953.02
+PROD104,Children's Book Lite,Books,41374.19
+PROD105,Smartphone Plus,Electronics,24335.22
+PROD106,Sunscreen Plus,Beauty,62441.68
+PROD107,Children's Book X,Books,22863.79
+PROD108,Sneakers Pro,Fashion,18671.78
+PROD109,Fiction Book Plus,Books,55527.48
+PROD110,Jeans Plus,Fashion,44114.33
+PROD111,Vacuum Cleaner X,Home & Kitchen,1498.41
+PROD112,Smartwatch Plus,Electronics,42149.32
+PROD113,Face Wash Plus,Beauty,16554.15
+PROD114,Bedsheet Lite,Home & Kitchen,58227.19
+PROD115,Vacuum Cleaner Classic,Home & Kitchen,14339.16
+PROD116,Air Fryer X,Home & Kitchen,25934.88
+PROD117,Smartphone X,Electronics,64963.02
+PROD118,Air Fryer X,Home & Kitchen,39666.06
+PROD119,Mixer Lite,Home & Kitchen,4335.7
+PROD120,Bedsheet Classic,Home & Kitchen,17121.58
+PROD121,Cookware Set Plus,Home & Kitchen,33720.14
+PROD122,T-Shirt X,Fashion,26384.98
+PROD123,Cookware Set Pro,Home & Kitchen,42669.61
+PROD124,Bedsheet Lite,Home & Kitchen,26417.41
+PROD125,Tablet X,Electronics,53077.57
+PROD126,Cookware Set X,Home & Kitchen,41562.36
+PROD127,Cookbook X,Books,19651.93
+PROD128,Jacket Plus,Fashion,19236.5
+PROD129,Career Guide Classic,Books,47191.82
+PROD130,Moisturizer Classic,Beauty,42607.02
+PROD131,Sneakers Plus,Fashion,48424.55
+PROD132,Vacuum Cleaner Classic,Home & Kitchen,24284.39
+PROD133,Shampoo Lite,Beauty,55358.51
+PROD134,Fiction Book X,Books,37803.87
+PROD135,Face Wash Lite,Beauty,57834.7
+PROD136,Face Wash Lite,Beauty,34533.06
+PROD137,Fiction Book Plus,Books,9100.41
+PROD138,Sneakers Lite,Fashion,64170.0
+PROD139,Career Guide Classic,Books,56082.99
+PROD140,T-Shirt Lite,Fashion,21753.72
+PROD141,Sneakers Pro,Fashion,504.44
+PROD142,Cookware Set Plus,Home & Kitchen,37542.45
+PROD143,Dress Pro,Fashion,8584.64
+PROD144,Biography Lite,Books,28000.28
+PROD145,Biography Pro,Books,2643.64
+PROD146,Sneakers Pro,Fashion,58001.91
+PROD147,Moisturizer Pro,Beauty,44052.96
+PROD148,Jeans Classic,Fashion,20422.89
+PROD149,Smartwatch X,Electronics,38345.45
+PROD150,T-Shirt Pro,Fashion,19522.8
+PROD151,Vacuum Cleaner X,Home & Kitchen,38844.37
+PROD152,Vacuum Cleaner Plus,Home & Kitchen,22408.43
+PROD153,Cookbook Plus,Books,10883.62
+PROD154,Fiction Book Plus,Books,14735.25
+PROD155,Jeans Pro,Fashion,38411.69
+PROD156,T-Shirt Classic,Fashion,46279.64
+PROD157,Smartwatch Classic,Electronics,50176.75
+PROD158,Face Wash X,Beauty,64655.27
+PROD159,Smartphone Pro,Electronics,44895.47
+PROD160,Biography Lite,Books,8208.08
+PROD161,Vacuum Cleaner Plus,Home & Kitchen,13515.28
+PROD162,Headphones Lite,Electronics,43075.53
+PROD163,Shampoo X,Beauty,39444.71
+PROD164,Dress Pro,Fashion,33350.21
+PROD165,Face Wash Classic,Beauty,7587.13
+PROD166,Smartwatch Plus,Electronics,39662.93
+PROD167,Air Fryer Plus,Home & Kitchen,23392.69
+PROD168,Cookbook Plus,Books,2752.53
+PROD169,Career Guide Lite,Books,21622.44
+PROD170,Smartphone Pro,Electronics,58965.73
+PROD171,Sunscreen Plus,Beauty,61724.05
+PROD172,Face Wash Pro,Beauty,58829.61
+PROD173,Dress Classic,Fashion,17314.57
+PROD174,Smartphone Plus,Electronics,56844.18
+PROD175,Bedsheet Classic,Home & Kitchen,27803.92
+PROD176,Smartphone Pro,Electronics,825.78
+PROD177,Jeans Classic,Fashion,23367.13
+PROD178,Children's Book Classic,Books,57125.09
+PROD179,Headphones Classic,Electronics,12049.12
+PROD180,Biography Lite,Books,17814.06
+PROD181,Biography Lite,Books,42244.9
+PROD182,T-Shirt Plus,Fashion,45311.5
+PROD183,Laptop Pro,Electronics,27158.01
+PROD184,Sunscreen X,Beauty,44159.55
+PROD185,Jacket Lite,Fashion,50689.63
+PROD186,Face Wash Plus,Beauty,31503.04
+PROD187,Fiction Book Lite,Books,28756.02
+PROD188,Headphones Classic,Electronics,999.95
+PROD189,Perfume X,Beauty,14713.45
+PROD190,Air Fryer X,Home & Kitchen,44797.75
+PROD191,Face Wash Lite,Beauty,43078.68
+PROD192,Dress Classic,Fashion,43208.11
+PROD193,Career Guide X,Books,58005.5
+PROD194,Face Wash Pro,Beauty,41891.88
+PROD195,Jacket Lite,Fashion,55401.1
+PROD196,T-Shirt Lite,Fashion,20976.39
+PROD197,Bedsheet Pro,Home & Kitchen,33048.53
+PROD198,Sunscreen Lite,Beauty,53148.11
+PROD199,Smartwatch Lite,Electronics,52121.53
+PROD200,Fiction Book Lite,Books,29169.46
